@@ -1,1 +1,1 @@
-There is imgs
+There are imgs
